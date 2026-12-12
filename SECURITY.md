@@ -1,6 +1,6 @@
 # Security policy
 
-This policy covers every repository of the VaneUI organization: [`@vaneui/ui`](https://github.com/vaneui/vaneui), [`@vaneui/md`](https://github.com/vaneui/md), [`@vaneui/mcp`](https://github.com/vaneui/mcp) and the [vaneui.com](https://github.com/vaneui/web) site.
+This policy covers every repository of the VaneUI organization: [`@vaneui/ui`](https://github.com/vaneui/vaneui), [`@vaneui/md`](https://github.com/vaneui/md), [`@vaneui/charts`](https://github.com/vaneui/charts), [`@vaneui/mcp`](https://github.com/vaneui/mcp), the [agent skills](https://github.com/vaneui/skills) and the [vaneui.com](https://github.com/vaneui/web) site.
 
 ## Supported versions
 
